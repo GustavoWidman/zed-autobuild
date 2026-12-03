@@ -98,16 +98,16 @@
         "rust-overlay": "rust-overlay"
       },
       "locked": {
-        "lastModified": 1795621682,
-        "narHash": "sha256-FtzU4Dhehw1ccOD1++wpheVcc3CB0Uxjt8dp8yc9tvU=",
+        "lastModified": 1796224004,
+        "narHash": "sha256-r98GfAf7O/UOJImArpsanQAauiYEr0DvOuSU9xDthII=",
         "owner": "zed-industries",
         "repo": "zed",
-        "rev": "45c1fa29c1912702ac82cdfd55cdeed7deecd3bb",
+        "rev": "48befcc204dc716f37dddef52e6cb81ec8ae8ecb",
         "type": "github"
       },
       "original": {
         "owner": "zed-industries",
-        "ref": "v1.31.0-pre",
+        "ref": "v1.32.0-pre",
         "repo": "zed",
         "type": "github"
       }
